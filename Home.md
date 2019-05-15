@@ -1,6 +1,13 @@
 # How to add Webctrl sensors to frog-uhm project
 
-Modify `webctrl-config.toml` and `value-remap.toml`, specifically:
+Modify `webctrl-config.toml` and `value-remap.toml` at 
+
+```
+/var/local/scrape-util/projects/uhm-frog
+```
+
+Specifically:
+
  1. Start from `webctrl-config.toml` and copy and paste the template from the other sensors, modifying webctrl sensor path (i.e. the ABSPATH), and giving it a unique name and the proper unit. 
  2. Then go to `value-remap.toml` and scroll to the bottom where a long list of sensor names is being assigned a purpose id. Here, you have to manually concatenate the `building`, `sensor name you created` and `unit` with the `-` symbol, as done with the others. 
 
