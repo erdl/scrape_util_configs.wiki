@@ -37,7 +37,7 @@ Once this is done, the sensor ids that were added to `value-remap.toml` should b
 
 With a default timestamp, dating to around 2017. This timestamp seems to originate from the file:
 
-/var/local/scrape-util/projects/uhm-frog/state-files/webctrl.toml 
+/var/local/scrape-util/projects/uhm-frog/webctrl.toml 
 
 For sensors being added to webctrl.
 
