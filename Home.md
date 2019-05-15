@@ -4,6 +4,8 @@ Modify `webctrl-config.toml` and `value-remap.toml`, specifically:
  1. Start from `webctrl-config.toml` and copy and paste the template from the other sensors, modifying webctrl sensor path (i.e. the ABSPATH), and giving it a unique name and the proper unit. 
  2. Then go to `value-remap.toml` and scroll to the bottom where a long list of sensor names is being assigned a purpose id. Here, you have to manually concatenate the `building`, `sensor name you created` and `unit` with the `-` symbol, as done with the others. 
 
+**Obs: The unit used has no impact on adding readings. In the reading table in the database, a unit column will be filled with whatever is typed, be it an existing unit or a new one. The scrape-util cares not to what is typed there. It is just a string and it is not used.
+
 After this is done, you are all set. 
 
 Instead of waiting enough time for the cron-job to re-run scrape-utils, you can run it manually, just like the cron.job does:
