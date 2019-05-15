@@ -22,13 +22,17 @@ Also, you will need sudo permissions (due to bad design) to execute the code. Yo
 vim /etc/crontab
 ```
 
-Once this is done, the 2 sensor ids described in `value-remap.toml` should be added to: 
+Once this is done, the sensor ids that were added to `value-remap.toml` should be added to: 
 
 ```
-/var/local/scrape-util/projects/uhm-frog/state-files
+/var/local/scrape-util/projects/uhm-frog/state-files/webctrl.toml
 ```
 
 With a default timestamp, dating to around 2017. This timestamp seems to originate from the file:
+
+/var/local/scrape-util/projects/uhm-frog/state-files/webctrl.toml 
+
+For sensors being added to webctrl.
 
 On the field at the top:
 
@@ -49,6 +53,6 @@ Doing so has solved the issue of no data being added.
 
 Finally, check the reading table for the purpose ids you added, they should be there. No resets in the server are necessary. 
 
-If you are wondering what the other block of purpose ids are, they are likely some within logic of scrape-utils to perform average operations, etc from a collections of sensors. No one knows how to edit that, so please do not modify.
+If you are wondering what the other block of purpose ids are, they are likely some within logic of scrape-utils to perform average operations, etc from a collection of sensors. No one knows how to edit that, so please do not modify.
 
 Lastly, note that the webctrl-config.toml is NOT versioned. This is because it unfortunately also includes the username and password of the API, which should NOT be versioned. Because of that, we gave up versioning the value-remap.toml, to avoid inconsistency of the files and confusion. 
